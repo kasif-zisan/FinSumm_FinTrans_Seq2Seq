@@ -28,7 +28,7 @@ Build a summarization model, trained from scratch, specialized for financial new
 ## History
 
 - **2023:** a Seq2Seq model with Bahdanau attention was built and trained. Its output was poor (mostly repeated common words), so the paper was not written.
-- **2026:** the project was revived. Work so far: find out why the model failed, and improve both the data and the model.
+- **2026:** the project was revived. Work so far: find out why the model failed, and improve both the data and the model. See [MODEL_IMPROVEMENTS.md](MODEL_IMPROVEMENTS.md) for what was changed and the current results.
 
 ## What the model should produce
 
